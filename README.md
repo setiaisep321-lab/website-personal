@@ -22,6 +22,30 @@
             --white: #FFFFFF;
             --light-gray: #EEEEEE;
             --transition: all 0.3s ease;
+            .about-img img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid var(--primary-color);
+    box-shadow: 0 0 15px rgba(0, 128, 128, 0.5);
+    animation: glowPulse 2.5s infinite ease-in-out;
+    transition: all 0.4s ease;
+}
+
+@keyframes glowPulse {
+    0% {
+        box-shadow: 0 0 12px rgba(0, 128, 128, 0.4);
+    }
+    50% {
+        box-shadow: 0 0 35px rgba(0, 128, 128, 0.9);
+        transform: scale(1.03);
+    }
+    100% {
+        box-shadow: 0 0 12px rgba(0, 128, 128, 0.4);
+    }
+}
+
         }
 
         /* --- Reset & Gaya Dasar --- */
@@ -485,7 +509,6 @@
                     <div class="about-img">
                         <!-- Ganti 'URL_FOTO_ANDA' dengan link foto profil Anda -->
                         <img src="WhatsApp Image 2025-11-05 at 22.37.31_724234d0.jpg" alt="Profile Picture">
-
                     </div>
                 </div>
             </div>
