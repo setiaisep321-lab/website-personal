@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -485,7 +484,8 @@
                     </div>
                     <div class="about-img">
                         <!-- Ganti 'URL_FOTO_ANDA' dengan link foto profil Anda -->
-                        <img src="c:\Users\setia\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\TempState\57AEEE35C98205091E18D1140E9F38CF\WhatsApp Image 2025-11-05 at 22.37.31_86e4fc3f.jpg" alt="Profile Picture">
+                        <img src="WhatsApp Image 2025-11-05 at 22.37.31_724234d0.jpg" alt="Profile Picture">
+
                     </div>
                 </div>
             </div>
@@ -618,4 +618,3 @@
 
 </body>
 </html>
-
